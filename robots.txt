@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brandmifurnish.github.io/dota-2-fps-enhancer-frame-rate-uncap-removes/sitemap.xml
